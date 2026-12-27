@@ -1,0 +1,11 @@
+{
+  "name": "graf",
+  "version": "1.0.0",
+  "description": "Official read-only OAuth 2.1 MCP extension for GRAF meeting summaries, speaker-attributed transcripts, and cross-meeting search (English & Russian).",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "graf": {
+      "httpUrl": "https://rec.2brain.pro/mcp"
+    }
+  }
+}
